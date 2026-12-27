@@ -101,4 +101,4 @@ AssertionStrategy.ItemStrategy = (scoped in info, scoped in message) =>
 
 ## License
 
-[LGPL-3.0](COPYING.LESSER)
+[MIT](LICENSE)

@@ -143,4 +143,4 @@ Assertion messages support localization through [Crowdin](https://crowdin.com/pr
 
 ## License
 
-[LGPL-3.0](../COPYING.LESSER)
+[MIT](../LICENSE)
