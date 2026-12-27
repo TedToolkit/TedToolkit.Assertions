@@ -72,4 +72,4 @@ The `write-tedtoolkit-assertions` skill ships in `TedToolkit.Assertions`, which 
 
 ## License
 
-[LGPL-3.0](../COPYING.LESSER)
+[MIT](../LICENSE)
