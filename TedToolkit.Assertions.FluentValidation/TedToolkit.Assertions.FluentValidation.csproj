@@ -7,8 +7,9 @@
   </PropertyGroup>
 
   <PropertyGroup>
-    <Title>Assertion.FluentValidation</Title>
-    <Description>Use this package with Fluent Validation</Description>
+    <Title>TedToolkit.Assertions.FluentValidation</Title>
+    <Description>FluentValidation integration for TedToolkit.Assertions, enabling IValidator&lt;T&gt; checks through BeValidBy assertions.</Description>
+    <PackageTags>assertions;fluentvalidation;validation;tedtoolkit</PackageTags>
     <IsAotCompatible Condition="$([MSBuild]::IsTargetFrameworkCompatible('$(TargetFramework)', 'net8.0'))">true</IsAotCompatible>
   </PropertyGroup>
 

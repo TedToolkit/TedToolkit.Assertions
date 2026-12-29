@@ -7,8 +7,9 @@
   </PropertyGroup>
 
   <PropertyGroup>
-    <Title>Assertion.Logging</Title>
-    <Description>Logs assertion failures through Microsoft.Extensions.Logging.</Description>
+    <Title>TedToolkit.Assertions.Logging</Title>
+    <Description>Microsoft.Extensions.Logging integration for TedToolkit.Assertions that logs assertion failures through scoped logger strategies.</Description>
+    <PackageTags>assertions;logging;microsoft-extensions-logging;tedtoolkit</PackageTags>
     <SuppressTfmSupportBuildWarnings>true</SuppressTfmSupportBuildWarnings>
     <IsAotCompatible Condition="$([MSBuild]::IsTargetFrameworkCompatible('$(TargetFramework)', 'net8.0'))">true</IsAotCompatible>
   </PropertyGroup>
