@@ -7,8 +7,9 @@
   </PropertyGroup>
 
   <PropertyGroup>
-    <Title>Assertion</Title>
-    <Description>Some amazing assertion.</Description>
+    <Title>TedToolkit.Assertions</Title>
+    <Description>Fluent, extensible .NET assertion library with source-generated extension methods, multi-level severity (Must/Should/Could), assertion scopes, and localization.</Description>
+    <PackageTags>assertions;fluent;validation;guard;source-generator;localization</PackageTags>
     <IsAotCompatible Condition="$([MSBuild]::IsTargetFrameworkCompatible('$(TargetFramework)', 'net8.0'))">true</IsAotCompatible>
   </PropertyGroup>
 
