@@ -1,11 +1,15 @@
 ﻿<Project Sdk="Microsoft.NET.Sdk">
-  <Import Project="..\externals\TedToolkit\props\CodeAnalysis.props"/>
-  <Import Project="..\externals\TedToolkit\props\NugetPackage.props"/>
-  <Import Project="..\externals\TedToolkit\props\AlmostAllFrameworks.props"/>
+  <Import Project="CodeAnalysis.props" Sdk="TedToolkit.Build.Sdk"/>
+  <Import Project="NugetPackage.props" Sdk="TedToolkit.Build.Sdk"/>
+  <Import Project="AlmostAllFrameworks.props" Sdk="TedToolkit.Build.Sdk"/>
+  <PropertyGroup>
+    <TargetFrameworks>$(TargetFrameworks);net11.0</TargetFrameworks>
+  </PropertyGroup>
 
   <PropertyGroup>
-    <Title>Assertion</Title>
-    <Description>Some amazing assertion.</Description>
+    <Title>TedToolkit.Assertions</Title>
+    <Description>Fluent, extensible .NET assertion library with source-generated extension methods, multi-level severity (Must/Should/Could), assertion scopes, and localization.</Description>
+    <PackageTags>assertions;fluent;validation;guard;source-generator;localization</PackageTags>
     <IsAotCompatible Condition="$([MSBuild]::IsTargetFrameworkCompatible('$(TargetFramework)', 'net8.0'))">true</IsAotCompatible>
   </PropertyGroup>
 

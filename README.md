@@ -8,8 +8,9 @@ A fluent, extensible assertion library for .NET with source-generated extension 
 
 | Package | Description |
 | ------- | ----------- |
-| [TedToolkit.Assertions](https://www.nuget.org/packages/TedToolkit.Assertions) | Core assertion library |
-| [TedToolkit.Assertions.FluentValidation](https://www.nuget.org/packages/TedToolkit.Assertions.FluentValidation) | FluentValidation integration |
+| [TedToolkit.Assertions](https://www.nuget.org/packages/TedToolkit.Assertions) | Core assertion library with source-generated extension methods and severity levels |
+| [TedToolkit.Assertions.FluentValidation](https://www.nuget.org/packages/TedToolkit.Assertions.FluentValidation) | FluentValidation integration (`BeValidBy`) |
+| [TedToolkit.Assertions.Logging](https://www.nuget.org/packages/TedToolkit.Assertions.Logging) | `Microsoft.Extensions.Logging` failure-logging strategy |
 
 ## Features
 
@@ -101,4 +102,4 @@ AssertionStrategy.ItemStrategy = (scoped in info, scoped in message) =>
 
 ## License
 
-[LGPL-3.0](COPYING.LESSER)
+[MIT](LICENSE)

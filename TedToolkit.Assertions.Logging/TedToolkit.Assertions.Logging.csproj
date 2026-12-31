@@ -1,11 +1,15 @@
 <Project Sdk="Microsoft.NET.Sdk">
-  <Import Project="..\externals\TedToolkit\props\CodeAnalysis.props"/>
-  <Import Project="..\externals\TedToolkit\props\NugetPackage.props"/>
-  <Import Project="..\externals\TedToolkit\props\AlmostAllFrameworks.props"/>
+  <Import Project="CodeAnalysis.props" Sdk="TedToolkit.Build.Sdk"/>
+  <Import Project="NugetPackage.props" Sdk="TedToolkit.Build.Sdk"/>
+  <Import Project="AlmostAllFrameworks.props" Sdk="TedToolkit.Build.Sdk"/>
+  <PropertyGroup>
+    <TargetFrameworks>$(TargetFrameworks);net11.0</TargetFrameworks>
+  </PropertyGroup>
 
   <PropertyGroup>
-    <Title>Assertion.Logging</Title>
-    <Description>Logs assertion failures through Microsoft.Extensions.Logging.</Description>
+    <Title>TedToolkit.Assertions.Logging</Title>
+    <Description>Microsoft.Extensions.Logging integration for TedToolkit.Assertions that logs assertion failures through scoped logger strategies.</Description>
+    <PackageTags>assertions;logging;microsoft-extensions-logging;tedtoolkit</PackageTags>
     <SuppressTfmSupportBuildWarnings>true</SuppressTfmSupportBuildWarnings>
     <IsAotCompatible Condition="$([MSBuild]::IsTargetFrameworkCompatible('$(TargetFramework)', 'net8.0'))">true</IsAotCompatible>
   </PropertyGroup>
